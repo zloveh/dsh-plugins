@@ -1,0 +1,58 @@
+{
+  "name": "@zloveh/dsh-usage-overview",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Adds a left-sidebar Usage & balance page with today's local token use, DeepSeek Platform spend, and the current account balance.",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "usage",
+    "balance",
+    "tokens"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zloveh/dsh-plugins.git",
+    "directory": "plugins/usage-overview"
+  },
+  "bugs": {
+    "url": "https://github.com/zloveh/dsh-plugins/issues"
+  },
+  "homepage": "https://github.com/zloveh/dsh-plugins/tree/main/plugins/usage-overview#readme",
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "usage.js",
+    "spend.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

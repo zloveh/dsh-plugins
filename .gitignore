@@ -1,0 +1,6 @@
+node_modules/
+pnpm-lock.yaml
+.pnpm-store/
+.plugin-market-cache/
+.DS_Store
+*.log

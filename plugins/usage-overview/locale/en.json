@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Usage & balance",
+    "description": "Adds a Usage & balance entry to the left sidebar. Open it to see today's local DSH token use, today's DeepSeek Platform spend, and the signed-in account balance; use Refresh to read all three again. Token counts are local session statistics; spend and balance require signing in to DeepSeek (from Settings or the cards' Sign in action) and come from the Platform. The spend amount is read from the Platform's private usage endpoint and may include calls from other clients and devices."
+  }
+}

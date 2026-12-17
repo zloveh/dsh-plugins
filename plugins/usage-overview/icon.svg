@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Usage and balance">
+  <defs>
+    <linearGradient id="usage-overview-bg" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="usage-overview-card" x1="32" y1="30" x2="96" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#usage-overview-bg)"/>
+  <circle cx="104" cy="24" r="24" fill="#FFFFFF" fill-opacity=".12"/>
+  <circle cx="24" cy="106" r="27" fill="#FFFFFF" fill-opacity=".08"/>
+  <rect x="30" y="30" width="70" height="70" rx="18" fill="url(#usage-overview-card)"/>
+  <path d="M47 82V64" stroke="#1D4ED8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M64 82V49" stroke="#1D4ED8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M81 82V57" stroke="#0EA5E9" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="100" cy="100" r="20" fill="#F59E0B"/>
+  <circle cx="100" cy="100" r="14" fill="none" stroke="#FEF3C7" stroke-width="2.5"/>
+  <circle cx="100" cy="100" r="3.5" fill="#FEF3C7"/>
+</svg>
