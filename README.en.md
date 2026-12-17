@@ -8,7 +8,7 @@ Chinese: [README.md](README.md)
 
 | Plugin | Version | Description |
 | --- | --- | --- |
-| [Usage & balance](plugins/usage-overview/README.md) | 1.0.1 | Adds a **Usage & balance** page to the left sidebar with today's local DSH token use, DeepSeek Platform spend, and account balance. |
+| [Usage & balance](plugins/usage-overview/README.md) | 1.0.2 | Adds a **Usage & balance** page to the left sidebar with today's local DSH token use, DeepSeek Platform spend, and account balance. |
 
 ## Installation
 
@@ -25,19 +25,33 @@ git+https://github.com/zloveh/dsh-plugins.git#main&path:/plugins/usage-overview
 DSH installs the package from the repository's `plugins/usage-overview` directory. The spec above follows the `main` branch; for a reproducible install, use the full commit recorded for the version in [`index.json`](index.json):
 
 ```text
-git+https://github.com/zloveh/dsh-plugins.git#dd1871180cdca151b49216056a31e129e3156da3&path:/plugins/usage-overview
+git+https://github.com/zloveh/dsh-plugins.git#f8330dfb4461a6c243406dbdcf87ff2596dc08c9&path:/plugins/usage-overview
 ```
 
 ### Install from the plugin index
 
 1. Turn on **Custom plugin indexes** under **Plugins** → **Experimental plugins**.
-2. Open **Discover**, select **Add index source**, and enter:
+2. Open **Discover**, select **Add index source**, and enter a Git repository address (leave **Index file path** and **Git ref** blank to read the root `index.json` on the default branch):
 
    ```text
-   https://raw.githubusercontent.com/zloveh/dsh-plugins/main/index.json
+   git+ssh://git@github.com/zloveh/dsh-plugins.git
+   ```
+
+   Or use HTTPS:
+
+   ```text
+   git+https://github.com/zloveh/dsh-plugins.git
    ```
 
 3. Find **Usage & balance**, select **Install**, and confirm the source.
+
+If Git access is unavailable, use the jsDelivr JSON mirror:
+
+```text
+https://cdn.jsdelivr.net/gh/zloveh/dsh-plugins@main/index.json
+```
+
+> `raw.githubusercontent.com` can time out on some networks, so the installation instructions use the Git repository or the jsDelivr mirror; both read the same `index.json`.
 
 Every version in the index is pinned to a full Git commit; update the index when you release a plugin version.
 

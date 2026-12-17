@@ -19,7 +19,7 @@
         "en": "Adds a Usage & balance page to the left sidebar with today's local DSH token use, DeepSeek Platform spend, and the signed-in account balance.",
         "zh": "在左侧栏增加“用量与余额”页面，显示今日本机 DSH token 用量、DeepSeek 平台今日消耗金额和已登录账户余额。"
       },
-      "icon": "plugins/usage-overview/icon.svg",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJVc2FnZSBhbmQgYmFsYW5jZSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InVzYWdlLW92ZXJ2aWV3LWJnIiB4MT0iMTYiIHkxPSI4IiB4Mj0iMTEyIiB5Mj0iMTIwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiMyNTYzRUIiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMEVBNUU5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJ1c2FnZS1vdmVydmlldy1jYXJkIiB4MT0iMzIiIHkxPSIzMCIgeDI9Ijk2IiB5Mj0iMTAwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiNGRkZGRkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjREJFQUZFIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjMwIiBmaWxsPSJ1cmwoI3VzYWdlLW92ZXJ2aWV3LWJnKSIvPgogIDxjaXJjbGUgY3g9IjEwNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIuMTIiLz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjEwNiIgcj0iMjciIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iLjA4Ii8+CiAgPHJlY3QgeD0iMzAiIHk9IjMwIiB3aWR0aD0iNzAiIGhlaWdodD0iNzAiIHJ4PSIxOCIgZmlsbD0idXJsKCN1c2FnZS1vdmVydmlldy1jYXJkKSIvPgogIDxwYXRoIGQ9Ik00NyA4MlY2NCIgc3Ryb2tlPSIjMUQ0RUQ4IiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik02NCA4MlY0OSIgc3Ryb2tlPSIjMUQ0RUQ4IiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik04MSA4MlY1NyIgc3Ryb2tlPSIjMEVBNUU5IiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iMjAiIGZpbGw9IiNGNTlFMEIiLz4KICA8Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRUYzQzciIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSIzLjUiIGZpbGw9IiNGRUYzQzciLz4KPC9zdmc+Cg==",
       "author": "zloveh",
       "homepage": "https://github.com/zloveh/dsh-plugins/tree/main/plugins/usage-overview#readme",
       "repository": {
@@ -36,6 +36,19 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1797505401,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zloveh/dsh-plugins",
+            "commit": "f8330dfb4461a6c243406dbdcf87ff2596dc08c9",
+            "path": "plugins/usage-overview"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.3"
+          }
+        },
         {
           "version": "1.0.1",
           "publishTimestamp": 1797504951,
