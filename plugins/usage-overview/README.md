@@ -1,3 +1,5 @@
+English | [简体中文](README.zh.md)
+
 # Usage & balance
 
 A DeepSeek Harness (DSH) plugin that adds a **Usage & balance** entry to the left sidebar. Open it to see three cards:

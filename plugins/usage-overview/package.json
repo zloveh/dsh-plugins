@@ -1,6 +1,6 @@
 {
   "name": "@zloveh/dsh-usage-overview",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Adds a left-sidebar Usage & balance page with today's local token use, DeepSeek Platform spend, and the current account balance.",
   "license": "MIT",
@@ -38,7 +38,8 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "README.zh.md"
   ],
   "dsh": {
     "bundle": {
