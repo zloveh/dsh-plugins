@@ -15,7 +15,7 @@
 本插件属于 [zloveh/dsh-plugins](https://github.com/zloveh/dsh-plugins) 插件集合，发布名为 `@zloveh/dsh-usage-overview`。要求 DSH `^0.3.0-rc.3`，并且 DSH 可以调用 `pnpm` 完成包安装。
 
 - **直接从 GitHub 安装：** 打开 **Plugins**，选择 **Add plugin**，输入 `git+https://github.com/zloveh/dsh-plugins.git#main&path:/plugins/usage-overview`。
-- **通过插件索引安装：** 启用实验性 **Custom plugin indexes** bundle，打开 **Discover**，添加索引地址 `https://raw.githubusercontent.com/zloveh/dsh-plugins/main/index.json`，然后安装 **用量与余额**。
+- **通过插件索引安装：** 启用实验性 **Custom plugin indexes** bundle，打开 **Discover**，添加 Git 仓库地址 `git+ssh://git@github.com/zloveh/dsh-plugins.git`（或 `git+https://github.com/zloveh/dsh-plugins.git`），然后安装 **用量与余额**。如果 Git 访问不可用，可以使用 JSON 镜像 `https://cdn.jsdelivr.net/gh/zloveh/dsh-plugins@main/index.json`。
 - **从本地检出安装：** 克隆该集合，在 **Add plugin** 中填写 `plugins/usage-overview` 的绝对路径。
 
 安装后，在左侧栏打开 **用量与余额**。

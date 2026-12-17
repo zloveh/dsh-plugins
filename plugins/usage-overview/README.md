@@ -15,7 +15,7 @@ Use **Refresh** to read all three cards immediately. The page also re-reads the 
 This plugin is part of the [zloveh/dsh-plugins](https://github.com/zloveh/dsh-plugins) collection and is published there as `@zloveh/dsh-usage-overview`. It requires DSH `^0.3.0-rc.3` and a `pnpm` executable available to DSH for package installation.
 
 - **Directly from GitHub:** open **Plugins**, choose **Add plugin**, and enter `git+https://github.com/zloveh/dsh-plugins.git#main&path:/plugins/usage-overview`.
-- **From the plugin index:** enable the experimental **Custom plugin indexes** bundle, open **Discover**, add the index source `https://raw.githubusercontent.com/zloveh/dsh-plugins/main/index.json`, and install **Usage & balance**.
+- **From the plugin index:** enable the experimental **Custom plugin indexes** bundle, open **Discover**, add the Git repository source `git+ssh://git@github.com/zloveh/dsh-plugins.git` (or `git+https://github.com/zloveh/dsh-plugins.git`), and install **Usage & balance**. If Git access is unavailable, use the JSON mirror `https://cdn.jsdelivr.net/gh/zloveh/dsh-plugins@main/index.json`.
 - **From a local checkout:** clone the collection and enter the absolute path to `plugins/usage-overview` in **Add plugin**.
 
 After installation, open **Usage & balance** in the left sidebar.
