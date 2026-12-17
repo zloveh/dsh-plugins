@@ -1,6 +1,6 @@
 # DSH plugin collection
 
-A collection of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) plugins. Each plugin lives in its own directory under `plugins/` and can be installed independently.
+A collection of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) plugins. Each plugin lives in its own directory under `plugins/`, provides READMEs in English and Chinese, and can be installed independently.
 
 Chinese: [README.md](README.md)
 
@@ -8,7 +8,7 @@ Chinese: [README.md](README.md)
 
 | Plugin | Version | Description |
 | --- | --- | --- |
-| [Usage & balance](plugins/usage-overview) | 1.0.0 | Adds a **Usage & balance** page to the left sidebar with today's local DSH token use, DeepSeek Platform spend, and account balance. |
+| [Usage & balance](plugins/usage-overview/README.md) | 1.0.1 | Adds a **Usage & balance** page to the left sidebar with today's local DSH token use, DeepSeek Platform spend, and account balance. |
 
 ## Installation
 
@@ -25,7 +25,7 @@ git+https://github.com/zloveh/dsh-plugins.git#main&path:/plugins/usage-overview
 DSH installs the package from the repository's `plugins/usage-overview` directory. The spec above follows the `main` branch; for a reproducible install, use the full commit recorded for the version in [`index.json`](index.json):
 
 ```text
-git+https://github.com/zloveh/dsh-plugins.git#0d59cb60d842a3a52cc2e47b9f69970b289ce059&path:/plugins/usage-overview
+git+https://github.com/zloveh/dsh-plugins.git#dd1871180cdca151b49216056a31e129e3156da3&path:/plugins/usage-overview
 ```
 
 ### Install from the plugin index

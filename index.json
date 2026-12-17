@@ -37,6 +37,19 @@
       },
       "versions": [
         {
+          "version": "1.0.1",
+          "publishTimestamp": 1797504951,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zloveh/dsh-plugins",
+            "commit": "dd1871180cdca151b49216056a31e129e3156da3",
+            "path": "plugins/usage-overview"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.3"
+          }
+        },
+        {
           "version": "1.0.0",
           "publishTimestamp": 1797504382,
           "source": {

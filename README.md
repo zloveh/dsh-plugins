@@ -1,6 +1,6 @@
 # DSH 插件集合
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）的插件集合。每个插件独立维护在 `plugins/` 目录中，可以单独安装，互不依赖。
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）的插件集合。每个插件独立维护在 `plugins/` 目录中，提供中英文 README，可以单独安装，互不依赖。
 
 English: [README.en.md](README.en.md)
 
@@ -8,7 +8,7 @@ English: [README.en.md](README.en.md)
 
 | 插件 | 版本 | 说明 |
 | --- | --- | --- |
-| [用量与余额](plugins/usage-overview) | 1.0.0 | 在左侧栏增加“用量与余额”页面：今日本机 DSH token 用量、DeepSeek 平台今日消耗金额与账户余额。 |
+| [用量与余额](plugins/usage-overview/README.zh.md) | 1.0.1 | 在左侧栏增加“用量与余额”页面：今日本机 DSH token 用量、DeepSeek 平台今日消耗金额与账户余额。 |
 
 ## 安装
 
@@ -25,7 +25,7 @@ git+https://github.com/zloveh/dsh-plugins.git#main&path:/plugins/usage-overview
 DSH 会从仓库的 `plugins/usage-overview` 目录安装该插件。上面的写法跟随 `main` 分支；如需可复现的安装，可以使用 [`index.json`](index.json) 中该版本固定的完整 commit：
 
 ```text
-git+https://github.com/zloveh/dsh-plugins.git#0d59cb60d842a3a52cc2e47b9f69970b289ce059&path:/plugins/usage-overview
+git+https://github.com/zloveh/dsh-plugins.git#dd1871180cdca151b49216056a31e129e3156da3&path:/plugins/usage-overview
 ```
 
 ### 方式二：通过插件索引安装
