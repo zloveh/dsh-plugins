@@ -25,7 +25,7 @@ git+https://github.com/zloveh/dsh-plugins.git#main&path:/plugins/usage-overview
 DSH installs the package from the repository's `plugins/usage-overview` directory. The spec above follows the `main` branch; for a reproducible install, use the full commit recorded for the version in [`index.json`](index.json):
 
 ```text
-git+https://github.com/zloveh/dsh-plugins.git#<commit>&path:/plugins/usage-overview
+git+https://github.com/zloveh/dsh-plugins.git#0d59cb60d842a3a52cc2e47b9f69970b289ce059&path:/plugins/usage-overview
 ```
 
 ### Install from the plugin index
